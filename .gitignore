@@ -1,0 +1,9 @@
+# KiCad: backups and personal settings
+*.kicad_prl
+*-backups/
+.history/
+_autosave-*
+*.lck
+fp-info-cache
+# SolidWorks
+~$*

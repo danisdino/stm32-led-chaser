@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "STM32_LED")(type "KiCad")(uri "${KIPRJMOD}/libs/STM32_LED.pretty")(options "")(descr "Custom footprints for this project"))
+)
